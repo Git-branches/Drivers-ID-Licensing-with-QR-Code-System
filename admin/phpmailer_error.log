@@ -1,0 +1,2 @@
+2025-10-23 05:49:46 - PHPMailer autoloader not found. Please run "composer require phpmailer/phpmailer" in C:\xampp\htdocs\Dlicense. Checked paths: ../vendor/autoload.php, vendor/autoload.php, ../../vendor/autoload.php, C:/xampp/htdocs/Dlicense/vendor/autoload.php
+2025-10-23 05:50:39 - PHPMailer autoloader not found. Please run "composer require phpmailer/phpmailer" in C:\xampp\htdocs\Dlicense. Checked paths: ../vendor/autoload.php, vendor/autoload.php, ../../vendor/autoload.php, C:/xampp/htdocs/Dlicense/vendor/autoload.php
