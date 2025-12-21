@@ -23,8 +23,9 @@ It provides a centralized and secure way to streamline the licensing process and
 | Server | Apache (XAMPP / LAMP) |
 | QR Code | PHP QR Code Library |
 
-## 🛠️ Tech Stack
+## 🛠️ Adnmin
 Admin Account: admin@license.com
+
 Admin Password: password
 
 
