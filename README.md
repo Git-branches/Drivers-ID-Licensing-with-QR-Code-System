@@ -23,6 +23,11 @@ It provides a centralized and secure way to streamline the licensing process and
 | Server | Apache (XAMPP / LAMP) |
 | QR Code | PHP QR Code Library |
 
+## 🛠️ Tech Stack
+Admin Account: admin@license.com
+Admin Password: password
+
+
 
 ## 👩‍💻 Developer
 Rhon Jon G. Romero 📫 ejromero294@gmail.com 💼 (https://github.com/Git-branches)
